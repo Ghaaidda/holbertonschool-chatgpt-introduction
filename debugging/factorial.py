@@ -1,13 +1,27 @@
 #!/usr/bin/python3
-#prompt: debug code
+"""
+prompt: Add the comments to this code.
+You should have 3 sections: 
+function description, parameters and returns.
+"""
+
 import sys
 
 def factorial(n):
-    result = 1
-    while n > 1:
-        result *= n
-        n -= 1 #fix: update n to avoid infinit loop
-    return result
+    """
+    Function Description:
+        Calculates the factorial of a non-negative integer using recursion.
+
+    Parameters:
+        n (int): The non-negative integer whose factorial is to be calculated.
+
+    Returns:
+        int: The factorial of n.
+    """
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n - 1)
 
 f = factorial(int(sys.argv[1]))
 print(f)
